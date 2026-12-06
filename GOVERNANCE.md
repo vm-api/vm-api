@@ -8,6 +8,8 @@ Maintainers review contributions, guide technical direction, coordinate releases
 
 The initial maintainer is [Arunesh Pandey (@aruneshpa)](https://github.com/aruneshpa). Maintainer responsibilities and membership are recorded publicly in the repository.
 
+Providers hosted in the `vm-api` organization have their own maintainers; see [provider repositories](docs/provider-repositories.md).
+
 ## Decisions and contributions
 
 Work is discussed through public GitHub issues and pull requests. Small changes can go directly to a PR; significant API or architectural changes should start with an issue so contributors can discuss the approach.
