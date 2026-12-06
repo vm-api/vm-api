@@ -18,6 +18,19 @@ git commit -s -m "Describe the change"
 
 The sign-off is a `Signed-off-by` trailer; it is separate from cryptographic commit signing. Sign off every contribution commit. Do not sign for another author or rewrite someone else's commits. If a DCO check reports an error, follow its repair instructions while preserving authorship and coordinate before rewriting a shared branch.
 
+If you forgot to sign off your own commits and rewriting them is not practical, add a remediation commit instead. Its message has one line per unsigned commit, followed by your own sign-off:
+
+```text
+DCO Remediation Commit for Your Name <you@example.com>
+
+I, Your Name <you@example.com>, hereby add my Signed-off-by to this commit: <commit SHA>
+I, Your Name <you@example.com>, hereby add my Signed-off-by to this commit: <commit SHA>
+
+Signed-off-by: Your Name <you@example.com>
+```
+
+The name and email must match each commit's author. Only the author can remediate their own commits.
+
 The project uses the DCO rather than requiring an additional project CLA. Installing the DCO GitHub App and requiring its check are repository administration steps; this document alone does not enforce sign-offs.
 
 ## Build and validate
